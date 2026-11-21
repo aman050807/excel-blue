@@ -808,3 +808,61 @@ dialog.egh-dlg::backdrop { background: rgba(13, 27, 46, 0.45); cursor: pointer; 
         padding-top: clamp(36px, 4.5cqw, 72px); padding-bottom: clamp(32px, 4cqw, 64px);
     }
 }
+
+/* Readability update, 21 Nov 2026. Keep the approved fonts, artwork and layouts. */
+div.site-shell { font-size: 18px; font-weight: 400; line-height: 1.7; }
+.egh-lede, .egh-sub, .egh-body, .egh-lede2, .egh-cat-intro,
+.egh-partner-text, .egh-band-text, .egh-band-card-text,
+.egh-contact-value, .egh-dlg-desc,
+.egh-about .egh-story .egh-body {
+    font-size: 18px; line-height: 1.75;
+}
+.egh-pillar-detail, .egh-fact .egh-pillar-detail,
+.egh-fact-1 .egh-pillar-detail, .egh-prod-desc,
+.egh-area-line, .egh-brand-line, .egh-prow-detail, .egh-how-detail,
+.egh-leader-bio, .egh-about .egh-leader-bio,
+.egh-partner-tag, .egh-partner-contact, .egh-featbox-text,
+.egh-dlg-hl li { font-size: 17px; line-height: 1.7; }
+.egh-eyebrow, .egh-contact-label, .egh-prod-brand,
+.egh-brand-form, .egh-fact-label, .egh-partner-meta,
+.egh-dlg-badge, .egh-dlg-hl-title, .egh-featbox-badge,
+.egh-featbox-stat-label, .egh-quote-attr {
+    font-size: 14px; line-height: 1.6; letter-spacing: .1em;
+}
+.egh-btn, .egh-nav-link, .egh-nav-mobile-link,
+.egh-catnav-link, .egh-fltchip, .egh-footer-pill,
+.egh-prod-more, .egh-rangecard-count, .egh-country-name,
+.egh-footer-copy, .egh-cat-note { font-size: 16px; line-height: 1.6; }
+.egh-footer-line { font-size: 17px; line-height: 1.7; }
+.egh-prod-name { font-size: 25px; line-height: 1.25; margin-bottom: 10px; }
+.egh-h2 { font-size: clamp(28px, 3.4vw, 36px); line-height: 1.2; }
+.egh-fact-value, .egh-about .egh-leader-name,
+.egh-leader-name, .egh-partner-name, .egh-featbox-title,
+.egh-band-card-title, .egh-brand-name { font-size: 25px; line-height: 1.3; }
+.egh-area-name, .egh-prow-name, .egh-how-name,
+.egh-partner-title { font-size: 20px; line-height: 1.4; }
+.egh-quote, .egh-story .egh-quote, .egh-about .egh-quote {
+    font-size: 22px; line-height: 1.5;
+}
+.egh-featbox-stat-value { font-size: 23px; line-height: 1.25; }
+.egh-prod-brand { margin-bottom: 8px; }
+.egh-body + .egh-body { margin-top: 20px; }
+.egh-lede2, .egh-body { max-width: 680px; }
+.egh-sub { max-width: 600px; }
+.egh-leader-bio, .egh-about .egh-leader-bio { max-width: 36ch; }
+.egh-contact-value, .egh-partner-contact { overflow-wrap: anywhere; }
+.egh-prodgrid { row-gap: 24px; }
+.egh-dlg-hl-title { color: var(--egh-navy-2); }
+.egh-dlg-close { width: 44px; height: 44px; }
+.egh-catnav-link, .egh-fltchip { min-height: 44px; }
+@media (min-width: 768px) and (max-width: 1039px) {
+    .egh-header-row { column-gap: 12px; }
+    .egh-nav-desktop { gap: 0; }
+    .egh-nav-link { padding-left: 10px; padding-right: 10px; }
+}
+@media (max-width: 767px) {
+    .egh-dlg-name { font-size: 27px; }
+    .egh-catnav-link { padding: 9px 14px; }
+    .egh-featbox-stats { grid-template-columns: 1fr; }
+    .egh-featbox-stat { padding: 16px; }
+}
