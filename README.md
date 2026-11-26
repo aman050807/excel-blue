@@ -4,7 +4,7 @@ React + TypeScript + Vite website with Home, About, Products, Partners and Conta
 
 ## Structure
 
-- `index.html`, `vite.config.ts`, `vercel.json` - app entry and config (root)
+- `index.html`, `package.json`, `tsconfig.json`, `vercel.json` - app entry and config (root)
 - `src/` - TypeScript/React sources (`main.tsx`, `App.tsx`, `products.ts`, stylesheets)
 - `src/assets/` - images and artwork imported by the app
 
